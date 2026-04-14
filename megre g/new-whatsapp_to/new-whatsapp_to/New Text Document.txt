@@ -1,0 +1,20 @@
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">   fa fa link
+
+
+    <!---Call and Whatasapp-->
+
+    <link href="css/callandwhatsapp.css" rel="stylesheet" />
+
+    <div class="fixedwhatapp">
+        <a class="phonenumber" href="https://wa.me/910000000000"><span><i class="fa fa-whatsapp"></i></span>
+            <p>WhatsApp</p>
+        </a>
+    </div>
+    <div class="fixedcall1">
+        <div class="phonenumber"><span><i class="fa fa-phone"></i></span>
+            <p><a class="phn" href="tel:+910000000000">Call Now</a></p>
+        </div>
+    </div>
+ <!---Call and Whatasapp End-->
+
